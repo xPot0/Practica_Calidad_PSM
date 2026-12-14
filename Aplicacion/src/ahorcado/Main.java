@@ -19,8 +19,10 @@ public class Main {
         Juego juego = new Juego(elegida);
         Scanner teclado = new Scanner(System.in);
 
-        while (juego.getPalabraOculta().contains("_")) {
+        while (juego.getPalabraOculta().contains("_") && juego.getFallos() < Juego.MAX_FALLOS) {
+            System.out.println(Dibujo.dibujar(juego.getFallos()));
             System.out.println(juego.getPalabraOculta());
+            System.out.println("Fallos: " + juego.getFallos() + "/" + Juego.MAX_FALLOS);
             System.out.print("Letra: ");
             String entrada = teclado.nextLine();
 
@@ -32,6 +34,8 @@ public class Main {
                 System.out.println("Esa letra no está.");
             }
         }
+        teclado.close();
+        System.out.println(Dibujo.dibujar(juego.getFallos()));
         System.out.println(juego.getPalabraOculta());
     }
 }

@@ -1,8 +1,11 @@
 package ahorcado;
 
 public class Juego {
+    public static final int MAX_FALLOS = 6;
+
     private String palabra;
     private String letrasAcertadas = "";
+    private int fallos = 0;
 
     public Juego(String palabra) {
         this.palabra = palabra.toLowerCase();
@@ -14,7 +17,12 @@ public class Juego {
             letrasAcertadas += letra;
             return true;
         }
+        fallos++;
         return false;
+    }
+
+    public int getFallos() {
+        return fallos;
     }
 
     public String getPalabraOculta() {
