@@ -19,7 +19,7 @@ public class Main {
         Juego juego = new Juego(elegida);
         Scanner teclado = new Scanner(System.in);
 
-        while (juego.getPalabraOculta().contains("_") && juego.getFallos() < Juego.MAX_FALLOS) {
+        while (!juego.haTerminado()) {
             System.out.println(Dibujo.dibujar(juego.getFallos()));
             System.out.println(juego.getPalabraOculta());
             System.out.println("Fallos: " + juego.getFallos() + "/" + Juego.MAX_FALLOS);
@@ -36,6 +36,10 @@ public class Main {
         }
         teclado.close();
         System.out.println(Dibujo.dibujar(juego.getFallos()));
-        System.out.println(juego.getPalabraOculta());
+        if (juego.getFallos() >= Juego.MAX_FALLOS) {
+            System.out.println("Has perdido. La palabra era: " + juego.getPalabra());
+        } else {
+            System.out.println("¡Has ganado! La palabra era: " + juego.getPalabra());
+        }
     }
 }

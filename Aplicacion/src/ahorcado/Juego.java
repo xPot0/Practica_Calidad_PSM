@@ -25,6 +25,14 @@ public class Juego {
         return fallos;
     }
 
+    public String getPalabra() {
+        return palabra;
+    }
+
+    public boolean haTerminado() {
+        return fallos >= MAX_FALLOS || !getPalabraOculta().contains("_");
+    }
+
     public String getPalabraOculta() {
         String oculta = "";
         for (int i = 0; i < palabra.length(); i++) {
