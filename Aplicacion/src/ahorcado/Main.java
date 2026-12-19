@@ -10,7 +10,7 @@ public class Main {
             "software", "calidad", "medicion", "repositorio"
         };
 
-    static final int MAX_PARTIDAS = 5;
+    static final int VICTORIAS_NECESARIAS = 3;
 
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
@@ -38,7 +38,11 @@ public class Main {
     }
 
     static void jugarCompeticion(Scanner teclado) {
-        for (int partida = 1; partida <= MAX_PARTIDAS; partida++) {
+        int victorias1 = 0;
+        int victorias2 = 0;
+        int partida = 1;
+
+        while (victorias1 < VICTORIAS_NECESARIAS && victorias2 < VICTORIAS_NECESARIAS) {
             int proponente;
             int adivinador;
             if (partida % 2 == 1) {
@@ -49,18 +53,35 @@ public class Main {
                 adivinador = 1;
             }
 
-            System.out.println("=== Partida " + partida + " de " + MAX_PARTIDAS + " ===");
+            System.out.println("=== Partida " + partida + " ===");
             String secreta = pedirPalabraSecreta(teclado, proponente, adivinador);
             ocultarPantalla();
 
             System.out.println("Jugador " + adivinador + ", te toca adivinar.");
             boolean adivinada = jugarPartida(teclado, new Juego(secreta));
 
+            int ganador;
             if (adivinada) {
-                System.out.println("Esta partida la gana el jugador " + adivinador + ".");
+                ganador = adivinador;
             } else {
-                System.out.println("Esta partida la gana el jugador " + proponente + ".");
+                ganador = proponente;
             }
+
+            if (ganador == 1) {
+                victorias1++;
+            } else {
+                victorias2++;
+            }
+
+            System.out.println("Partida " + partida + ": punto para el jugador " + ganador + ".");
+            System.out.println("Marcador: Jugador 1 = " + victorias1 + " | Jugador 2 = " + victorias2);
+            partida++;
+        }
+
+        if (victorias1 > victorias2) {
+            System.out.println("¡Gana la competición el jugador 1!");
+        } else {
+            System.out.println("¡Gana la competición el jugador 2!");
         }
     }
 
