@@ -5,20 +5,32 @@ public class Juego {
 
     private String palabra;
     private String letrasAcertadas = "";
+    private String letrasUsadas = "";
     private int fallos = 0;
 
     public Juego(String palabra) {
         this.palabra = palabra.toLowerCase();
     }
 
+    public boolean yaUsada(char letra) {
+        return letrasUsadas.indexOf(Character.toLowerCase(letra)) >= 0;
+    }
+
     public boolean introducirLetra(char letra) {
         letra = Character.toLowerCase(letra);
-        if (palabra.indexOf(letra) >= 0) {
-            letrasAcertadas += letra;
-            return true;
+        boolean acierto = palabra.indexOf(letra) >= 0;
+
+        if (yaUsada(letra)) {
+            return acierto;
         }
-        fallos++;
-        return false;
+
+        letrasUsadas += letra;
+        if (acierto) {
+            letrasAcertadas += letra;
+        } else {
+            fallos++;
+        }
+        return acierto;
     }
 
     public int getFallos() {

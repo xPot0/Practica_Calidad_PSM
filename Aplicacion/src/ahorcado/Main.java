@@ -124,6 +124,8 @@ public class Main {
 
             if (entrada.length() != 1) {
                 System.out.println("Introduce una sola letra.");
+            } else if (juego.yaUsada(entrada.charAt(0))) {
+                System.out.println("Ya habías probado esa letra. No cuenta como fallo.");
             } else if (juego.introducirLetra(entrada.charAt(0))) {
                 System.out.println("La letra está.");
             } else {
