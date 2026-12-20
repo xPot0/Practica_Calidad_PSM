@@ -3,7 +3,7 @@ package ahorcado;
 import java.util.Random;
 import java.util.Scanner;
 
-public class Main {
+public class Main { 
 
     static String[] palabras = {
             "programacion", "java", "ordenador", "teclado",
