@@ -1,0 +1,118 @@
+{
+  "schema_version": "PSM-CMEPPS-2026-E3",
+  "project_metadata": {
+    "student_name": "Manuel Jesús Salas Orta",
+    "project_name": "Ahorcado",
+    "github_repository": "https://github.com/xPot0/Practica_Calidad_PSM",
+    "loc_counting_criterion": "Líneas físicas Java sin líneas en blanco ni comentarios, excluyendo pruebas (cloc, mismo criterio en v1.0 y v1.1)"
+  },
+  "metric_mapping_from_e1": {
+    "PLAN_EFFORT_ESTIMATED": { "e1_original_name": "Esfuerzo estimado total (min)", "unit": "minutes" },
+    "PLAN_EFFORT_ACTUAL": { "e1_original_name": "Esfuerzo real total (min)", "unit": "minutes" },
+    "RES_EFFORT_BY_PHASE": { "e1_original_name": "Minutos reales por fase", "unit": "minutes" },
+    "PLAN_ISSUES_COMMITTED": { "e1_original_name": "Unidades comprometidas (Feature/Bug)", "unit": "count" },
+    "PLAN_ISSUES_COMPLETED": { "e1_original_name": "Unidades completadas (Feature/Bug)", "unit": "count" },
+    "SIZE_LOC_TOTAL": { "e1_original_name": "LOC", "unit": "loc" },
+    "SIZE_LOC_DELTA": { "e1_original_name": "LOC añadidas o modificadas", "unit": "loc" },
+    "SIZE_CLASSES_COUNT": { "e1_original_name": "Número de clases", "unit": "count" },
+    "SIZE_METHODS_COUNT": { "e1_original_name": "Número de métodos", "unit": "count" },
+    "QUAL_DEFECTS_INJECTED_PHASE": { "e1_original_name": "Nº de defectos por fase de inyección", "unit": "count" },
+    "QUAL_DEFECTS_REMOVED_PHASE": { "e1_original_name": "Nº de defectos por fase de eliminación", "unit": "count" },
+    "PLAN_UNIT_CYCLE_TIME": { "e1_original_name": "Cycle time de cada unidad", "unit": "hours" },
+    "TECH_LEAD_TIME_DELIVERY": { "e1_original_name": "Tiempo commit a release", "unit": "hours" },
+    "TECH_RELEASE_INFO": { "e1_original_name": "URL, etiqueta, commit y fecha de publicación", "unit": "metadata" }
+  },
+  "increments": {
+    "v1.0": {
+      "source_dashboard_archive": "pdash-Manuel_Jesus_Salas_Orta-2026-12-14.zip",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": null,
+        "PLAN_EFFORT_ACTUAL": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": null,
+          "design": null,
+          "code": null,
+          "compile": null,
+          "test": null,
+          "postmortem": null
+        },
+        "PLAN_ISSUES_COMMITTED": 3,
+        "PLAN_ISSUES_COMPLETED": 3,
+        "SIZE_LOC_TOTAL": 101,
+        "SIZE_LOC_DELTA": null,
+        "SIZE_CLASSES_COUNT": 3,
+        "SIZE_METHODS_COUNT": 7,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": null,
+          "design": null,
+          "code": null,
+          "compile": null,
+          "test": null
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": null,
+          "design": null,
+          "code": null,
+          "compile": null,
+          "test": null
+        },
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "TECH_LEAD_TIME_DELIVERY": null,
+        "TECH_RELEASE_INFO": {
+          "name": "V 1.0",
+          "tag": "V1.0",
+          "commit": "9c55611",
+          "published_at": "2026-12-20T16:28:11Z",
+          "url": "https://github.com/xPot0/Practica_Calidad_PSM/releases/tag/V1.0"
+        }
+      },
+      "custom_metrics": {}
+    },
+    "v1.1": {
+      "source_dashboard_archive": "pdash-Manuel_Jesus_Salas_Orta-2026-12-20.zip",
+      "start_date_raw": "2026-12-19T18:34:02",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 90,
+        "PLAN_EFFORT_ACTUAL": 73,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 3,
+          "design": 16,
+          "code": 39,
+          "compile": 4,
+          "test": 9,
+          "postmortem": 2
+        },
+        "PLAN_ISSUES_COMMITTED": 4,
+        "PLAN_ISSUES_COMPLETED": 4,
+        "SIZE_LOC_TOTAL": 189,
+        "SIZE_LOC_DELTA": 88,
+        "SIZE_CLASSES_COUNT": 3,
+        "SIZE_METHODS_COUNT": 13,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 2,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 1,
+          "test": 1
+        },
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "TECH_LEAD_TIME_DELIVERY": null,
+        "TECH_RELEASE_INFO": {
+          "name": "V1.1",
+          "tag": "V1.1",
+          "commit": "e73d7e8",
+          "published_at": "2026-12-20T16:32:53Z",
+          "url": "https://github.com/xPot0/Practica_Calidad_PSM/releases/tag/V1.1"
+        }
+      },
+      "custom_metrics": {}
+    }
+  }
+}
